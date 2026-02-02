@@ -1,0 +1,230 @@
+{
+	"easycom": {
+		"autoscan": true,
+		"custom": {
+			"^u-(.*)": "@/uni_modules/uview-plus/components/u-$1/u-$1.vue"
+		}
+	},
+	"pages": [
+		{
+			"path": "pages/smarttravel/index",
+			"style": {
+				"navigationBarTitleText": "智游"
+			}
+		},
+		{
+			"path": "pages/discovery/index",
+			"style": {
+				"navigationBarTitleText": "发现"
+			}
+		},
+		{
+			"path": "pages/discovery/user-detail",
+			"style": {
+				"navigationBarTitleText": "主页"
+			}
+		},
+		{
+			"path": "pages/discovery/travel-detail",
+			"style": {
+				"navigationBarTitleText": "游记详情"
+			}
+		},
+		{
+			"path": "pages/itinerary/index",
+			"style": {
+				"navigationBarTitleText": "行程"
+			}
+		},
+		{
+			"path": "pages/usercenter/index",
+			"style": {
+				"navigationBarTitleText": "我的"
+			}
+		},
+		{
+			"path": "pages/login/login",
+			"style": {
+				"navigationBarTitleText": "登录"
+			}
+		},
+		{
+			"path": "pages/index/index",
+			"style": {
+				"navigationBarTitleText": "首页"
+			}
+		},
+		{
+			"path": "pages/location/search",
+			"style": {
+				"navigationBarTitleText": "位置搜索",
+				"enablePullDownRefresh": false
+			}
+		},
+		{
+			"path": "pages/commpoent/findcity",
+			"style": {
+				"navigationBarTitleText": "选择城市"
+			}
+		},
+		{
+			"path": "pages/publish/index",
+			"style": {
+				"navigationStyle": "custom",
+				"disableScroll": true,
+				"app-plus": {
+					"animationType": "fade-in",
+					"background": "transparent",
+					"backgroundColor": "transparent",
+					"popGesture": "none"
+				}
+			}
+		}
+	],
+	"subPackages": [
+		{
+			"root": "package-discovery",
+			"pages": [
+				{
+					"path": "pages/detail",
+					"style": {
+						"navigationBarTitleText": "详情"
+					}
+				},
+				{
+					"path": "pages/public-travel",
+					"style": {
+						"navigationBarTitleText": "发布游记"
+					}
+				},
+				{
+					"path": "pages/AI-travel",
+					"style": {
+						"navigationBarTitleText": "智游"
+					}
+				},
+				{
+					"path": "pages/Customize-travel",
+					"style": {
+						"navigationBarTitleText": "自定义路线"
+					}
+				}
+			]
+		},
+		{
+			"root": "package-itinerary",
+			"pages": [
+				{
+					"path": "pages/planning",
+					"style": {
+						"navigationBarTitleText": "行程规划"
+					}
+				}
+			]
+		},
+		{
+			"root": "package-service",
+			"pages": [
+				{
+					"path": "pages/travelList",
+					"style": {
+						"navigationBarTitleText": "游记列表"
+					}
+				}
+			]
+		},
+		{
+			"root": "package-usercenter",
+			"pages": [
+				{
+					"path": "pages/settings",
+					"style": {
+						"navigationBarTitleText": "设置"
+					}
+				},
+				{
+					"path": "pages/userprofile",
+					"style": {
+						"navigationBarTitleText": "主页"
+					}
+				},
+				{
+					"path": "pages/travel/MY_TRAVEL",
+					"style": {
+						"navigationBarTitleText": "我的游记"
+					}
+				},
+				{
+					"path": "pages/travel/MY_COLLECT",
+					"style": {
+						"navigationBarTitleText": "我的收藏"
+					}
+				},
+				{
+					"path": "pages/travel/MY_LIKE",
+					"style": {
+						"navigationBarTitleText": "我的点赞"
+					}
+				},
+				{
+					"path": "pages/following",
+					"style": {
+						"navigationBarTitleText": "我的关注"
+					}
+				},
+				{
+					"path": "pages/followers",
+					"style": {
+						"navigationBarTitleText": "我的粉丝"
+					}
+				}
+			]
+		}
+	],
+	"globalStyle": {
+		"navigationBarTextStyle": "black",
+		"navigationBarTitleText": "生活旅游助手",
+		"navigationBarBackgroundColor": "#F8F8F8",
+		"backgroundColor": "#F8F8F8"
+	},
+	"tabBar": {
+		"color": "#7A7E83",
+		"selectedColor": "#007AFF",
+		"borderStyle": "black",
+		"backgroundColor": "#FFFFFF",
+		"list": [
+			{
+				"pagePath": "pages/smarttravel/index",
+				"iconPath": "static/tabbar/discovery.png",
+				"selectedIconPath": "static/tabbar/discovery-active.png",
+				"text": "智游"
+			},
+			{
+				"pagePath": "pages/itinerary/index",
+				"iconPath": "static/tabbar/itinerary.png",
+				"selectedIconPath": "static/tabbar/itinerary-active.png",
+				"text": "行程"
+			},
+			{
+				"iconPath": "static/tabbar/more.png",
+				"selectedIconPath": "static/tabbar/more-active.png",
+				"pagePath": "pages/publish/index",
+				"text": "发布",
+				"midButton": true
+			},
+			{
+				"pagePath": "pages/discovery/index",
+				"iconPath": "static/tabbar/service.png",
+				"selectedIconPath": "static/tabbar/service-active.png",
+				"text": "发现"
+			},
+			{
+				"pagePath": "pages/usercenter/index",
+				"iconPath": "static/tabbar/user.png",
+				"selectedIconPath": "static/tabbar/user-active.png",
+				"text": "我的"
+			}
+		]
+	},
+	"uniIdRouter": {}
+}

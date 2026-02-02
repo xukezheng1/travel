@@ -1,0 +1,62 @@
+@font-face {
+  font-family: "iconfont";
+  src: url('iconfont.ttf') format('truetype');
+}
+
+.iconfont {
+  font-family: "iconfont" !important;
+  font-size: 32rpx;
+  font-style: normal;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* 箭头向下 */
+.icon-arrow-down:before {
+  content: "\eb0a";
+}
+
+/* 机器人 */
+.icon-robot:before {
+  content: "\e624";
+}
+
+/* 箭头向右 */
+.icon-arrow-right:before {
+  content: "\eb08";
+}
+
+/* 关闭 */
+.icon-close:before {
+  content: "\e612";
+}
+
+/* 用户 */
+.icon-user:before {
+  content: "\e75c";
+}
+
+/* 发送 */
+.icon-send:before {
+  content: "\e689";
+}
+
+/* 位置 */
+.icon-location:before {
+  content: "\e60b";
+}
+
+/* 星星 */
+.icon-star:before {
+  content: "\f0144";
+}
+
+/* 对勾 */
+.icon-check:before {
+  content: "\e744";
+}
+
+/* 搜索 */
+.icon-search:before {
+  content: "\e61f";
+} 
